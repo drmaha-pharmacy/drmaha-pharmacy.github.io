@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#32164f">
-<meta name="description" content="صيدلية د. مها - تواصل مع الصيدلي للاستفسار عن توافر الأدوية والخدمات الصيدلية.">
+<meta name="description" content="صيدلية د. مها - تصفح أقسام الصيدلية وتواصل مع الصيدلي للاستفسار عن توافر المنتجات.">
 <title>صيدلية د. مها | الرعاية الصيدلية</title>
 <style>
 :root{--ink:#241a30;--muted:#82778d;--purple:#5c2b87;--deep:#32164f;--lav:#f3edf8;--line:#e9e1ef;--bg:#faf8fc;--green:#16865e}
@@ -13,18 +13,29 @@ a{text-decoration:none;color:inherit}.topline{background:var(--deep);color:#fff;
 header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{max-width:1100px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
 .brand{display:flex;align-items:center;gap:11px}.mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#7646a5,#32164f);color:white;display:grid;place-items:center;font-size:25px}.brand b{font-size:18px;color:var(--deep)}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
-.btn{border:0;border-radius:13px;padding:12px 17px;background:var(--purple);color:#fff;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;gap:7px}
-.btn.green{background:var(--green)}main{max-width:1100px;margin:auto;padding:25px 20px}
+.btn{border:0;border-radius:13px;padding:12px 17px;background:var(--purple);color:#fff;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer}
+.btn.green{background:var(--green)}.btn.light{background:#f0e9f6;color:var(--deep)}
+main{max-width:1100px;margin:auto;padding:25px 20px}
 .hero{background:linear-gradient(115deg,#2d1548,#593080 65%,#8057a7);color:white;border-radius:26px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}
 .kicker{display:inline-block;border:1px solid #ffffff55;background:#ffffff17;padding:7px 13px;border-radius:30px;font-size:12px}
 .hero h1{font-size:clamp(28px,4vw,44px);line-height:1.4;margin:16px 0 12px}.hero p{color:#eee5f6;line-height:2;margin:0 0 22px;font-size:15px}.hero-art{text-align:center;font-size:105px}
 .hero .btn{background:white;color:var(--deep)}.hero .btn.green{background:#19a16d;color:white}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
-.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px}
-.card .ico{font-size:30px}.card h3{font-size:16px;margin:10px 0 7px}.card p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;text-align:right;cursor:pointer;transition:.18s}
+.card:hover{border-color:#b99acb;transform:translateY(-2px)}.card .ico{font-size:30px}.card h3{font-size:16px;margin:10px 0 7px}.card p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
 .section{margin:32px 0}.section h2{font-size:23px;margin:0 0 12px}.section>p{font-size:13px;color:var(--muted);line-height:1.9}
 .notice{background:#f5f0fa;border:1px solid #e5d9ef;border-radius:16px;padding:17px;color:#5e4a70;font-size:13px;line-height:2}
 .contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.hidden{display:none!important}.pagehead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.pagehead h1{margin:0 0 7px;font-size:26px}.muted{color:var(--muted);font-size:13px;line-height:1.8}
+.search{width:100%;max-width:420px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font:inherit;background:#fff;margin:14px 0}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.product{background:#fff;border:1px solid var(--line);border-radius:17px;padding:15px;display:flex;flex-direction:column;min-height:225px}
+.pack{height:112px;border-radius:12px;background:linear-gradient(145deg,#f7f3fa,#eee6f4);display:grid;place-items:center;margin-bottom:13px;overflow:hidden}
+.pack span{font-size:43px}.product h3{font-size:17px;margin:0 0 7px}.product p{font-size:12px;color:var(--muted);line-height:1.8;margin:0 0 13px}
+.product-actions{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}.product-actions .btn{flex:1;min-width:110px;padding:10px 9px;font-size:12px}
+.empty{background:#fff;border:1px dashed var(--line);border-radius:15px;padding:25px;text-align:center;color:var(--muted);line-height:1.9}
+.cartbar{position:fixed;bottom:14px;left:14px;z-index:8;background:var(--deep);color:#fff;padding:11px 16px;border-radius:30px;box-shadow:0 5px 25px #24133333;font-size:13px}
 footer{background:#241333;color:white;padding:28px 20px;margin-top:40px}.foot{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{font-size:12px;color:#d8cde2;line-height:2;margin:8px 0}
 @media(max-width:650px){.nav{padding:10px 12px}.brand b{font-size:15px}.hero{grid-template-columns:1fr;padding:25px 21px}.hero-art{font-size:65px;grid-row:1}.hero h1{font-size:29px}.hero p{font-size:13px}.grid{grid-template-columns:1fr}main{padding:16px 11px}}
 </style>
@@ -32,30 +43,52 @@ footer{background:#241333;color:white;padding:28px 20px;margin-top:40px}.foot{ma
 <body>
 <div class="topline">أهلاً بيكم في صيدلية د. مها 💜 — صحتكم تهمنا</div>
 <header><nav class="nav">
-<a class="brand" href="#"><span class="mark">✚</span><span><b>صيدلية د. مها</b><small>Dr. Maha Pharmacy</small></span></a>
+<a class="brand" href="#" onclick="showHome();return false"><span class="mark">✚</span><span><b>صيدلية د. مها</b><small>Dr. Maha Pharmacy</small></span></a>
 <a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">تواصل عبر واتساب</a>
 </nav></header>
 <main>
-<section class="hero">
-<div><span class="kicker">الرعاية الصيدلية</span><h1>رعايتكم الصحية<br>تبدأ بسؤال الصيدلي</h1>
-<p>للاستفسار عن توافر الأصناف أو الخدمات الصيدلية، تواصلوا مباشرة مع صيدلية د. مها. يقوم الصيدلي بمراجعة الطلب والتأكد من التوافر والمتطلبات اللازمة قبل الصرف.</p>
-<a class="btn" href="https://wa.me/201103071104" target="_blank" rel="noopener">اسأل الصيدلي الآن</a>
-</div><div class="hero-art" aria-hidden="true">✚</div>
+<section id="home">
+ <section class="hero">
+  <div><span class="kicker">الرعاية الصيدلية</span><h1>رعايتكم الصحية<br>تبدأ بسؤال الصيدلي</h1>
+  <p>تصفح أقسام الصيدلية، واستفسر عن توافر الأصناف والخدمات. يقوم الصيدلي بمراجعة الطلب والتأكد من التوافر والمتطلبات اللازمة قبل الصرف.</p>
+  <a class="btn" href="https://wa.me/201103071104" target="_blank" rel="noopener">اسأل الصيدلي الآن</a></div><div class="hero-art" aria-hidden="true">✚</div>
+ </section>
+ <section class="section"><h2>أقسام الصيدلية</h2><p>اختار القسم لعرض المنتجات الموجودة فيه.</p>
+  <div class="grid">
+   <button class="card" onclick="openCategory('antibiotics')"><div class="ico">💊</div><h3>مضادات حيوية</h3><p>عرض الأسماء والاستفسار عن التوافر مع الصيدلي.</p></button>
+   <button class="card" onclick="openCategory('care')"><div class="ico">🧴</div><h3>العناية الشخصية</h3><p>منتجات العناية والنظافة الشخصية.</p></button>
+   <button class="card" onclick="openCategory('supplies')"><div class="ico">🩹</div><h3>مستلزمات طبية</h3><p>المستلزمات والأدوات الطبية.</p></button>
+  </div>
+ </section>
+ <section class="section"><h2>تواصل معنا</h2><div class="notice">للتأكد من توافر أي صنف أو معرفة التفاصيل، تواصلوا مع الصيدلية مباشرة.</div>
+  <div class="contact"><a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">واتساب الصيدلية</a><a class="btn" href="tel:01103071104">اتصل بالصيدلية</a></div>
+  <p>العنوان: فيصل، ترعة عبد العال ٢، بجانب البن التركي، أمام كازيون</p>
+ </section>
 </section>
-<section class="grid" aria-label="خدمات الصيدلية">
-<article class="card"><div class="ico">💊</div><h3>الأدوية</h3><p>للاستفسار عن التوافر، تواصل مع الصيدلي. يتم التحقق من الوصفة والمتطلبات المهنية قبل صرف الأصناف التي تستلزم ذلك.</p></article>
-<article class="card"><div class="ico">🩹</div><h3>المستلزمات الطبية</h3><p>اسأل الصيدلية عن المستلزمات الطبية المتاحة ومواصفاتها قبل الحضور.</p></article>
-<article class="card"><div class="ico">🧴</div><h3>العناية الشخصية</h3><p>تواصل معنا لمعرفة المنتجات المتاحة ومعلوماتها من مصدرها المعتمد.</p></article>
-</section>
-<section class="section">
-<h2>بخصوص الأدوية الظاهرة في صورة المخزون</h2>
-<div class="notice">تم تخصيص قسم الأدوية للاستفسار المباشر مع الصيدلي بدل عرض أسماء أدوية قد تحتاج إلى وصفة طبية أو توفير زر شراء لها. لا يتم تأكيد أي صنف أو صرفه إلا بعد مراجعة الصيدلي والتحقق من المتطلبات المناسبة. لم نضف أسماء أو تركيزات غير واضحة من الصورة حتى لا تظهر معلومات غير دقيقة.</div>
-<div class="contact"><a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">واتساب الصيدلية</a><a class="btn" href="tel:01103071104">اتصل بالصيدلية</a></div>
-</section>
-<section class="section">
-<h2>تواصل معنا</h2>
-<p>واتساب: 01103071104<br>العنوان: فيصل، ترعة عبد العال ٢، بجانب البن التركي، أمام كازيون</p>
+
+<section id="categoryPage" class="hidden">
+ <div class="pagehead"><div><h1 id="categoryTitle"></h1><div class="muted" id="categorySubtitle"></div></div><button class="btn light" onclick="showHome()">← رجوع للأقسام</button></div>
+ <div id="categoryNotice" class="notice"></div>
+ <input id="search" class="search" type="search" placeholder="ابحث باسم الدواء..." oninput="renderProducts()">
+ <div id="products" class="products"></div>
 </section>
 </main>
-<footer><div class="foot"><div><b>صيدلية د. مها</b><p>رعاية واهتمام وخدمة صيدلية موثوقة.</p></div><div><b>مواعيد واستفسارات</b><p>للتأكد من التوافر، تواصلوا معنا مباشرة.</p></div></div></footer>
+<div class="cartbar" id="cartbar">🛒 السلة: <span id="cartCount">0</span></div>
+<footer><div class="foot"><div><b>صيدلية د. مها</b><p>رعاية واهتمام وخدمة صيدلية موثوقة.</p></div><div><b>مواعيد واستفسارات</b><p>للتأكد من التوافر، تواصلوا معنا مباشرة.<br>01103071104</p></div></div></footer>
+<script>
+const WA="201103071104";
+const catalog={
+ antibiotics:{title:"المضادات الحيوية",subtitle:"الأسماء المقروءة من صورة المخزون. يلزم تأكيد التركيز والشكل الدوائي من العبوة.",notice:"الأدوية في هذا القسم للاستفسار مع الصيدلي فقط. لا تُضاف إلى السلة؛ ويحدد الصيدلي متطلبات الوصفة والصرف لكل صنف.",items:["Augmentin","Augram","Clavimox","Curam","Ceporex","Ciprofloxacin","Ciprodiazole","Doxycost 200 mg","Deltaclav","Hibiotic","Dalacin C","E-Mox","Floxamo","Flumox","Gastrobiotic","Levofloxacin","Klacid","Klacid XL","Moxiflox","Moxavidex","Megamox"]},
+ care:{title:"العناية الشخصية",subtitle:"منتجات العناية الشخصية المتاحة.",notice:"سيتم عرض المنتجات بعد إضافة بياناتها وصورها المؤكدة من مخزون الصيدلية.",items:[]},
+ supplies:{title:"المستلزمات الطبية",subtitle:"المستلزمات الطبية المتاحة.",notice:"سيتم عرض المنتجات بعد إضافة بياناتها وصورها المؤكدة من مخزون الصيدلية.",items:[]}
+};
+let current="antibiotics",cart=0;
+function showHome(){document.getElementById("home").classList.remove("hidden");document.getElementById("categoryPage").classList.add("hidden");window.scrollTo({top:0,behavior:"smooth"})}
+function openCategory(key){current=key;const c=catalog[key];document.getElementById("home").classList.add("hidden");document.getElementById("categoryPage").classList.remove("hidden");document.getElementById("categoryTitle").textContent=c.title;document.getElementById("categorySubtitle").textContent=c.subtitle;document.getElementById("categoryNotice").textContent=c.notice;document.getElementById("search").value="";renderProducts();window.scrollTo({top:0,behavior:"smooth"})}
+function renderProducts(){const c=catalog[current],q=document.getElementById("search").value.trim().toLowerCase(),items=c.items.filter(x=>x.toLowerCase().includes(q)),root=document.getElementById("products");
+ if(!items.length){root.innerHTML='<div class="empty">'+(c.items.length?'لا توجد نتائج مطابقة.':'القسم لسه مفيهوش منتجات مؤكدة. ابعت قائمة المخزون أو صور المنتجات لإضافتها بدقة.')+'</div>';return}
+ root.innerHTML=items.map(name=>`<article class="product"><div class="pack"><span>💊</span></div><h3>${escapeHtml(name)}</h3><p>الصورة والتركيز والتفاصيل النهائية قيد مراجعة العبوة الأصلية.</p><div class="product-actions"><a class="btn green" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent('مرحبًا، أريد الاستفسار عن توفر '+name+' والتركيز المناسب. برجاء مراجعة الصيدلي.')}">استفسار صيدلي</a></div></article>`).join("");
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+</script>
 </body></html>
