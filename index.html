@@ -4,97 +4,58 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#32164f">
-<meta name="description" content="صيدلية د. مها - متجر العناية الشخصية ومنتجات الأطفال والمستلزمات اليومية.">
-<title>صيدلية د. مها | متجر العناية اليومية</title>
+<meta name="description" content="صيدلية د. مها - تواصل مع الصيدلي للاستفسار عن توافر الأدوية والخدمات الصيدلية.">
+<title>صيدلية د. مها | الرعاية الصيدلية</title>
 <style>
-:root{--ink:#241a30;--muted:#82778d;--purple:#5c2b87;--deep:#32164f;--lav:#f3edf8;--line:#e9e1ef;--bg:#faf8fc;--green:#16865e;--white:#fff}
+:root{--ink:#241a30;--muted:#82778d;--purple:#5c2b87;--deep:#32164f;--lav:#f3edf8;--line:#e9e1ef;--bg:#faf8fc;--green:#16865e}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}
-a{text-decoration:none;color:inherit}button,input{font:inherit}
-.topline{background:var(--deep);color:#fff;text-align:center;padding:9px 12px;font-size:12px}
-header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{max-width:1180px;margin:auto;padding:13px 20px;display:flex;align-items:center;gap:18px}
-.brand{display:flex;align-items:center;gap:11px;min-width:max-content}.mark{width:48px;height:48px;border-radius:16px;background:linear-gradient(145deg,#7646a5,#32164f);color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 8px 18px #4c277522}.brand b{font-size:18px;color:var(--deep)}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
-.search{flex:1;position:relative}.search input{width:100%;border:1px solid var(--line);border-radius:14px;background:#faf9fc;padding:13px 42px 13px 14px;outline:none}.search:before{content:"⌕";position:absolute;right:14px;top:4px;font-size:27px;color:var(--muted)}
-.nav-actions{display:flex;gap:9px}.btn{border:0;border-radius:13px;padding:12px 16px;background:var(--purple);color:#fff;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}.btn.green{background:var(--green)}.btn.soft{background:var(--lav);color:var(--purple)}
-main{max-width:1180px;margin:auto;padding:26px 20px}
-.hero{background:linear-gradient(115deg,#2d1548 0%,#593080 62%,#8057a7 100%);color:white;border-radius:28px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center;position:relative;overflow:hidden;box-shadow:0 18px 45px #32164f20}
-.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff24;border-radius:50%;left:-80px;top:-150px;box-shadow:0 0 0 42px #ffffff0b,0 0 0 85px #ffffff08}
-.kicker{display:inline-block;border:1px solid #ffffff55;background:#ffffff17;padding:7px 13px;border-radius:30px;font-size:12px}.hero h1{font-size:clamp(30px,4vw,48px);line-height:1.35;margin:16px 0 12px}.hero p{color:#eee5f6;line-height:2;margin:0 0 23px;max-width:600px;font-size:15px}.hero-art{font-size:118px;text-align:center;z-index:1;filter:drop-shadow(0 14px 18px #160a24aa)}
-.hero .btn{background:#fff;color:var(--deep)}.hero .btn.green{background:#19a16d;color:#fff}
-.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:20px 0 30px}.benefit{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;display:flex;align-items:center;gap:12px}.benefit i{font-style:normal;font-size:25px}.benefit b{display:block;font-size:13px}.benefit small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:34px 0 16px}.section-head h2{font-size:23px;margin:0}.section-head p{font-size:13px;color:var(--muted);margin:6px 0 0}.section-head .hint{font-size:12px;color:var(--muted)}
-.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.cat{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px 10px;text-align:center;cursor:pointer;transition:.2s}.cat:hover,.cat.active{border-color:#a98bc5;transform:translateY(-2px);box-shadow:0 9px 20px #32164f10}.cat span{font-size:29px;display:block;margin-bottom:9px}.cat b{font-size:13px}
-.toolbar{display:flex;justify-content:space-between;align-items:center;margin:24px 0 13px;gap:12px}.toolbar p{font-size:12px;color:var(--muted);margin:0}
-.products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.product{background:#fff;border:1px solid var(--line);border-radius:19px;padding:12px;display:flex;flex-direction:column;min-width:0;transition:.2s}.product:hover{transform:translateY(-3px);box-shadow:0 12px 25px #32164f12}.product-img{height:205px;background:#fff;border-radius:13px;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #f1edf4}.product-img img{width:100%;height:100%;object-fit:contain;padding:9px}.product-info{padding:12px 3px 2px;display:flex;flex-direction:column;flex:1}.pill{font-size:10px;color:var(--purple);background:var(--lav);padding:5px 9px;border-radius:20px;align-self:flex-start}.product h3{font-size:14px;margin:10px 0 6px;line-height:1.6}.product p{font-size:11px;color:var(--muted);line-height:1.7;margin:0 0 12px}.product .btn{width:100%;margin-top:auto;padding:10px;font-size:12px}
-.disclaimer{margin:22px 0;background:#f5f0fa;border:1px solid #e5d9ef;border-radius:14px;padding:13px 15px;color:#5e4a70;font-size:12px;line-height:1.8}
-.cart{margin:34px 0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px}.cart-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.cart h2{font-size:21px;margin:0}.cart-list{margin:12px 0}.cart-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.qty{display:flex;align-items:center;gap:9px}.qty button{border:0;background:var(--lav);color:var(--purple);border-radius:8px;padding:5px 10px;cursor:pointer}.empty{text-align:center;color:var(--muted);padding:24px;font-size:13px}.cart-form{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.cart-form input{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px}.cart-form .full{grid-column:1/-1}.cart-note{color:var(--muted);font-size:11px;line-height:1.7}
-footer{background:#241333;color:white;padding:30px 20px;margin-top:40px}.foot{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{font-size:12px;color:#d8cde2;line-height:2;margin:8px 0}
-@media(max-width:850px){.products{grid-template-columns:repeat(3,1fr)}.categories{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:650px){.nav{flex-wrap:wrap;padding:10px 12px;gap:10px}.search{order:3;flex-basis:100%}.nav-actions{margin-right:auto}.nav-actions .btn{padding:10px 11px;font-size:11px}.brand b{font-size:15px}.brand small{font-size:9px}.mark{width:42px;height:42px}.hero{grid-template-columns:1fr;padding:25px 22px}.hero-art{font-size:68px;grid-row:1}.hero h1{font-size:30px}.hero p{font-size:13px}.benefits{grid-template-columns:1fr}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}main{padding:16px 11px}.product{padding:8px}.product-img{height:160px}.product h3{font-size:12px}.product p{font-size:10px}.section-head h2{font-size:20px}.cart-form{grid-template-columns:1fr}.cart-form .full{grid-column:auto}}
-@media(max-width:360px){.products{grid-template-columns:1fr}.product-img{height:210px}}
+a{text-decoration:none;color:inherit}.topline{background:var(--deep);color:#fff;text-align:center;padding:10px;font-size:12px}
+header{position:sticky;top:0;z-index:5;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.brand{display:flex;align-items:center;gap:11px}.mark{width:46px;height:46px;border-radius:15px;background:linear-gradient(145deg,#7646a5,#32164f);color:white;display:grid;place-items:center;font-size:25px}.brand b{font-size:18px;color:var(--deep)}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:4px}
+.btn{border:0;border-radius:13px;padding:12px 17px;background:var(--purple);color:#fff;font-weight:bold;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.btn.green{background:var(--green)}main{max-width:1100px;margin:auto;padding:25px 20px}
+.hero{background:linear-gradient(115deg,#2d1548,#593080 65%,#8057a7);color:white;border-radius:26px;padding:42px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}
+.kicker{display:inline-block;border:1px solid #ffffff55;background:#ffffff17;padding:7px 13px;border-radius:30px;font-size:12px}
+.hero h1{font-size:clamp(28px,4vw,44px);line-height:1.4;margin:16px 0 12px}.hero p{color:#eee5f6;line-height:2;margin:0 0 22px;font-size:15px}.hero-art{text-align:center;font-size:105px}
+.hero .btn{background:white;color:var(--deep)}.hero .btn.green{background:#19a16d;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px}
+.card .ico{font-size:30px}.card h3{font-size:16px;margin:10px 0 7px}.card p{font-size:12px;color:var(--muted);line-height:1.9;margin:0}
+.section{margin:32px 0}.section h2{font-size:23px;margin:0 0 12px}.section>p{font-size:13px;color:var(--muted);line-height:1.9}
+.notice{background:#f5f0fa;border:1px solid #e5d9ef;border-radius:16px;padding:17px;color:#5e4a70;font-size:13px;line-height:2}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+footer{background:#241333;color:white;padding:28px 20px;margin-top:40px}.foot{max-width:1100px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{font-size:12px;color:#d8cde2;line-height:2;margin:8px 0}
+@media(max-width:650px){.nav{padding:10px 12px}.brand b{font-size:15px}.hero{grid-template-columns:1fr;padding:25px 21px}.hero-art{font-size:65px;grid-row:1}.hero h1{font-size:29px}.hero p{font-size:13px}.grid{grid-template-columns:1fr}main{padding:16px 11px}}
 </style>
 </head>
 <body>
-<div class="topline">أهلاً بيكم في صيدلية د. مها — نهتم بتفاصيل رعايتكم اليومية 💜</div>
+<div class="topline">أهلاً بيكم في صيدلية د. مها 💜 — صحتكم تهمنا</div>
 <header><nav class="nav">
 <a class="brand" href="#"><span class="mark">✚</span><span><b>صيدلية د. مها</b><small>Dr. Maha Pharmacy</small></span></a>
-<div class="search"><input id="search" type="search" placeholder="ابحث عن منتج أو قسم..." aria-label="بحث عن منتج"></div>
-<div class="nav-actions"><a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">واتساب</a><button class="btn" onclick="document.getElementById('cart').scrollIntoView({behavior:'smooth'})">السلة (<span id="cartCount">0</span>)</button></div>
+<a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">تواصل عبر واتساب</a>
 </nav></header>
 <main>
-<section class="hero"><div><span class="kicker">متجر صيدلية د. مها</span><h1>كل احتياجات العناية اليومية<br>في مكان واحد</h1><p>اكتشفوا مجموعة مختارة من منتجات العناية الشخصية والأطفال والمستلزمات اليومية. تصفحوا الأقسام، أضيفوا المنتجات إلى السلة، وأرسلوا استفساركم للصيدلية بسهولة.</p><a class="btn" href="#shop">ابدأ التسوق</a> <a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">تواصل معنا</a></div><div class="hero-art" aria-hidden="true">✚</div></section>
-<section class="benefits">
-<div class="benefit"><i>🛍️</i><div><b>تجربة تسوق سهلة</b><small>تصفح واضح وسلة منظمة</small></div></div>
-<div class="benefit"><i>💬</i><div><b>تواصل مباشر</b><small>استفساراتك عبر واتساب</small></div></div>
-<div class="benefit"><i>💜</i><div><b>اهتمام بالتفاصيل</b><small>خدمة ودعم من الصيدلية</small></div></div>
+<section class="hero">
+<div><span class="kicker">الرعاية الصيدلية</span><h1>رعايتكم الصحية<br>تبدأ بسؤال الصيدلي</h1>
+<p>للاستفسار عن توافر الأصناف أو الخدمات الصيدلية، تواصلوا مباشرة مع صيدلية د. مها. يقوم الصيدلي بمراجعة الطلب والتأكد من التوافر والمتطلبات اللازمة قبل الصرف.</p>
+<a class="btn" href="https://wa.me/201103071104" target="_blank" rel="noopener">اسأل الصيدلي الآن</a>
+</div><div class="hero-art" aria-hidden="true">✚</div>
 </section>
-<section id="categories"><div class="section-head"><div><h2>تسوق حسب القسم</h2><p>اختار القسم وشوف المنتجات المتاحة فيه</p></div></div>
-<div class="categories">
-<button class="cat active" data-cat="all"><span>✨</span><b>كل المنتجات</b></button>
-<button class="cat" data-cat="baby"><span>🍼</span><b>الأطفال والعناية</b></button>
-<button class="cat" data-cat="skin"><span>🧴</span><b>العناية بالبشرة</b></button>
-<button class="cat" data-cat="hair"><span>🧖</span><b>العناية بالشعر</b></button>
-<button class="cat" data-cat="supplies"><span>🩹</span><b>المستلزمات اليومية</b></button>
-</div></section>
-<div class="disclaimer">المنتجات المعروضة هنا أمثلة لمنتجات عناية ومستلزمات غير دوائية. الأسعار والتوافر والتوصيل يتم تأكيدها من الصيدلية قبل اعتماد أي طلب.</div>
-<section id="shop"><div class="section-head"><div><h2>منتجات مختارة</h2><p>صور مستقلة للمنتجات — اضغط على زر الإضافة لوضع المنتج في السلة</p></div><span class="hint" id="results">5 منتجات</span></div>
-<div class="products" id="products"></div></section>
-<section class="cart" id="cart"><div class="cart-head"><h2>سلة التسوق</h2><span class="pill">طلبك في مكان واحد</span></div><div class="cart-list" id="cartList"><div class="empty">السلة فارغة حاليًا. أضف منتجًا للبدء.</div></div>
-<p class="cart-note">إرسال السلة هو طلب استفسار مبدئي فقط. الصيدلية تؤكد التوافر والسعر وتفاصيل التوصيل قبل اعتماد الطلب.</p>
-<div class="cart-form"><input id="customerName" placeholder="الاسم"><input id="customerPhone" type="tel" placeholder="رقم الموبايل"><input id="customerAddress" class="full" placeholder="العنوان (اختياري)"><button class="btn green full" onclick="sendOrder()">إرسال السلة عبر واتساب</button></div>
+<section class="grid" aria-label="خدمات الصيدلية">
+<article class="card"><div class="ico">💊</div><h3>الأدوية</h3><p>للاستفسار عن التوافر، تواصل مع الصيدلي. يتم التحقق من الوصفة والمتطلبات المهنية قبل صرف الأصناف التي تستلزم ذلك.</p></article>
+<article class="card"><div class="ico">🩹</div><h3>المستلزمات الطبية</h3><p>اسأل الصيدلية عن المستلزمات الطبية المتاحة ومواصفاتها قبل الحضور.</p></article>
+<article class="card"><div class="ico">🧴</div><h3>العناية الشخصية</h3><p>تواصل معنا لمعرفة المنتجات المتاحة ومعلوماتها من مصدرها المعتمد.</p></article>
+</section>
+<section class="section">
+<h2>بخصوص الأدوية الظاهرة في صورة المخزون</h2>
+<div class="notice">تم تخصيص قسم الأدوية للاستفسار المباشر مع الصيدلي بدل عرض أسماء أدوية قد تحتاج إلى وصفة طبية أو توفير زر شراء لها. لا يتم تأكيد أي صنف أو صرفه إلا بعد مراجعة الصيدلي والتحقق من المتطلبات المناسبة. لم نضف أسماء أو تركيزات غير واضحة من الصورة حتى لا تظهر معلومات غير دقيقة.</div>
+<div class="contact"><a class="btn green" href="https://wa.me/201103071104" target="_blank" rel="noopener">واتساب الصيدلية</a><a class="btn" href="tel:01103071104">اتصل بالصيدلية</a></div>
+</section>
+<section class="section">
+<h2>تواصل معنا</h2>
+<p>واتساب: 01103071104<br>العنوان: فيصل، ترعة عبد العال ٢، بجانب البن التركي، أمام كازيون</p>
 </section>
 </main>
-<footer><div class="foot"><div><b>صيدلية د. مها</b><p>رعايتك اليومية تبدأ باختيار موثوق.</p></div><div><b>تواصل معنا</b><p>واتساب الطلبات: 01103071104<br>العنوان: فيصل، ترعة عبد العال ٢، بجانب البن التركي، أمام كازيون</p></div></div></footer>
-<script>
-const products = [
-{id:1,name:"Dalin Baby Shampoo 200ml",ar:"شامبو دالين للأطفال 200 مل",cat:"baby",label:"الأطفال والعناية",desc:"شامبو أطفال — صورة المنتج من صفحة بيع خارجية.",img:"https://bonvila.com/cdn/shop/products/dalin-baby-shampoo-classic-200ml_1200x1200.jpg?v=1592408721"},
-{id:2,name:"Johnson's Baby Lotion 200ml",ar:"لوشن جونسون للأطفال 200 مل",cat:"baby",label:"الأطفال والعناية",desc:"لوشن عناية يومية للأطفال — صورة عبوة مستقلة.",img:"https://clicks.co.za/medias/?context=bWFzdGVyfHByb2R1Y3QtaW1hZ2VzfDkwNDI3fGltYWdlL2pwZWd8cHJvZHVjdC1pbWFnZXMvaDM3L2g4Zi8xMDM2MzQyODgzMTI2Mi5qcGd8OGYxNWUyMGFjYmNjYzA2YWM1ZWM2NTRiY2Y2ZTU4ZDAyNGZiYzAyYzIwY2NmMjlmNzJjZDA3OTQ4YjRkZTVmMw"},
-{id:3,name:"Super Kids Baby Shampoo 200ml",ar:"شامبو سوبر كيدز للأطفال 200 مل",cat:"hair",label:"العناية بالشعر",desc:"شامبو أطفال — صورة عبوة مستقلة.",img:"https://eg.sohaticare.com/cdn/shop/products/SuperKids-Baby-Shampoo-200ml-_1_48f7c646-9f0c-4e37-ab87-13d58ef49acf.png?v=1677752466"},
-{id:4,name:"Getwell First Aid Bandage",ar:"لاصق جروح جيت ويل",cat:"supplies",label:"المستلزمات اليومية",desc:"مستلزم إسعافات أولية — صورة العبوة.",img:"https://cdn.othoba.com/images/thumbs/0709524_cotton-bandage-100-pcs.jpeg"},
-{id:5,name:"CareMate Cotton Hygiene",ar:"منتجات قطن وعناية شخصية",cat:"skin",label:"العناية الشخصية",desc:"مجموعة منتجات قطنية للعناية الشخصية.",img:"https://futureconsumer.in/assets/img/brands/caremate-img7.jpg"}
-];
-let active="all", basket={};
-function render(){
- const q=document.getElementById("search").value.trim().toLowerCase();
- const shown=products.filter(p=>(active==="all"||p.cat===active)&&(`${p.name} ${p.ar} ${p.label}`).toLowerCase().includes(q));
- document.getElementById("results").textContent=shown.length+" منتجات";
- document.getElementById("products").innerHTML=shown.map(p=>`<article class="product"><div class="product-img"><img src="${p.img}" alt="${p.ar}" loading="lazy" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23f3edf8%22/%3E%3Ctext x=%22200%22 y=%22155%22 font-size=%2224%22 text-anchor=%22middle%22 fill=%22%235c2b87%22%3EProduct image%3C/text%3E%3C/svg%3E'"></div><div class="product-info"><span class="pill">${p.label}</span><h3>${p.ar}</h3><p>${p.desc}</p><button class="btn" onclick="addToCart(${p.id})">＋ أضف إلى السلة</button></div></article>`).join("")||'<div class="empty">لا توجد منتجات مطابقة.</div>';
-}
-document.querySelectorAll("[data-cat]").forEach(b=>b.addEventListener("click",()=>{active=b.dataset.cat;document.querySelectorAll("[data-cat]").forEach(x=>x.classList.toggle("active",x===b));render()}));
-document.getElementById("search").addEventListener("input",render);
-function addToCart(id){basket[id]=(basket[id]||0)+1;updateCart();document.getElementById("cart").scrollIntoView({behavior:"smooth"})}
-function changeQty(id,n){basket[id]=(basket[id]||0)+n;if(basket[id]<=0)delete basket[id];updateCart()}
-function updateCart(){
- const entries=Object.entries(basket);document.getElementById("cartCount").textContent=entries.reduce((s,[,n])=>s+n,0);
- document.getElementById("cartList").innerHTML=entries.length?entries.map(([id,n])=>{const p=products.find(x=>x.id==id);return `<div class="cart-row"><span>${p.ar}</span><span class="qty"><button onclick="changeQty(${id},-1)">−</button>${n}<button onclick="changeQty(${id},1)">＋</button></span></div>`}).join(""):'<div class="empty">السلة فارغة حاليًا. أضف منتجًا للبدء.</div>';
-}
-function sendOrder(){
- const entries=Object.entries(basket);if(!entries.length){alert("السلة فارغة.");return}
- const name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),address=document.getElementById("customerAddress").value.trim();
- const lines=entries.map(([id,n])=>products.find(p=>p.id==id).ar+" × "+n).join("، ");
- const msg="استفسار من موقع صيدلية د. مها\nالاسم: "+name+"\nرقم التواصل: "+phone+"\nالعنوان: "+address+"\nالمنتجات: "+lines+"\nيرجى تأكيد التوافر والسعر والتوصيل.";
- window.open("https://wa.me/201103071104?text="+encodeURIComponent(msg),"_blank");
-}
-render();updateCart();
-</script>
+<footer><div class="foot"><div><b>صيدلية د. مها</b><p>رعاية واهتمام وخدمة صيدلية موثوقة.</p></div><div><b>مواعيد واستفسارات</b><p>للتأكد من التوافر، تواصلوا معنا مباشرة.</p></div></div></footer>
 </body></html>
