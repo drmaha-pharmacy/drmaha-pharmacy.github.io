@@ -55,9 +55,12 @@ footer{background:#241333;color:white;padding:28px 20px;margin-top:40px}.foot{ma
  </section>
  <section class="section"><h2>أقسام الصيدلية</h2><p>اختار القسم لعرض المنتجات الموجودة فيه.</p>
   <div class="grid">
-   <button class="card" onclick="openCategory('antibiotics')"><div class="ico">💊</div><h3>مضادات حيوية</h3><p>عرض الأسماء والاستفسار عن التوافر مع الصيدلي.</p></button>
-   <button class="card" onclick="openCategory('care')"><div class="ico">🧴</div><h3>العناية الشخصية</h3><p>منتجات العناية والنظافة الشخصية.</p></button>
-   <button class="card" onclick="openCategory('supplies')"><div class="ico">🩹</div><h3>مستلزمات طبية</h3><p>المستلزمات والأدوات الطبية.</p></button>
+   <button class="card" onclick="openCategory('antibiotics')"><div class="ico">💊</div><h3>مضادات حيوية</h3><p>الأصناف المصنفة كمضادات حيوية حسب الاسم الظاهر، للاستفسار مع الصيدلي.</p></button>
+   <button class="card" onclick="openCategory('pain')"><div class="ico">🩺</div><h3>مسكنات وخافض حرارة</h3><p>أسماء منتجات ظاهرة مثل Cetal وDolphin وVoltaren.</p></button>
+   <button class="card" onclick="openCategory('cough')"><div class="ico">🍃</div><h3>الكحة والبرد</h3><p>منتجات الكحة والبرد الظاهرة في الصورة.</p></button>
+   <button class="card" onclick="openCategory('digestive')"><div class="ico">🧾</div><h3>الجهاز الهضمي ومنتجات أخرى</h3><p>أسماء ظاهرة تحتاج مراجعة التصنيف والعبوة.</p></button>
+   <button class="card" onclick="openCategory('tests')"><div class="ico">🔬</div><h3>اختبارات منزلية</h3><p>اختبارات ظاهرة على الرف.</p></button>
+   <button class="card" onclick="openCategory('unclear')"><div class="ico">📦</div><h3>أسماء تحتاج تأكيد</h3><p>عبوات موجودة بالصورة لكن الاسم غير مقروء بالكامل.</p></button>
   </div>
  </section>
  <section class="section"><h2>تواصل معنا</h2><div class="notice">للتأكد من توافر أي صنف أو معرفة التفاصيل، تواصلوا مع الصيدلية مباشرة.</div>
@@ -78,10 +81,13 @@ footer{background:#241333;color:white;padding:28px 20px;margin-top:40px}.foot{ma
 <script>
 const WA="201103071104";
 const catalog={
- antibiotics:{title:"المضادات الحيوية",subtitle:"الأسماء المقروءة من صورة المخزون. يلزم تأكيد التركيز والشكل الدوائي من العبوة.",notice:"الأدوية في هذا القسم للاستفسار مع الصيدلي فقط. لا تُضاف إلى السلة؛ ويحدد الصيدلي متطلبات الوصفة والصرف لكل صنف.",items:["Augmentin","Augram","Clavimox","Curam","Ceporex","Ciprofloxacin","Ciprodiazole","Doxycost 200 mg","Deltaclav","Hibiotic","Dalacin C","E-Mox","Floxamo","Flumox","Gastrobiotic","Levofloxacin","Klacid","Klacid XL","Moxiflox","Moxavidex","Megamox"]},
- care:{title:"العناية الشخصية",subtitle:"منتجات العناية الشخصية المتاحة.",notice:"سيتم عرض المنتجات بعد إضافة بياناتها وصورها المؤكدة من مخزون الصيدلية.",items:[]},
- supplies:{title:"المستلزمات الطبية",subtitle:"المستلزمات الطبية المتاحة.",notice:"سيتم عرض المنتجات بعد إضافة بياناتها وصورها المؤكدة من مخزون الصيدلية.",items:[]}
-};
+ antibiotics:{title:"المضادات الحيوية",subtitle:"أسماء أمكن قراءتها من صورة الرفوف. لا يعني ظهور الاسم تأكيد التوافر أو التركيز.",notice:"للاستفسار ومراجعة الصيدلي فقط. لا يوجد شراء أو صرف مباشر من الموقع؛ يراجع الصيدلي الوصفة والمتطلبات اللازمة لكل صنف.",items:["Augmentin","Augram","Clavimox","Curam","Ceporex","Ciprofloxacin","Ciprodiazole","Doxycost 200 mg","Deltaclav","Hibiotic","Dalacin C","E-Mox","Floxamo","Flumox","Levofloxacin","Lovir","Levanic 7","Klacid","Klacid XL","Moxiflox","Moxavidex","Megamox","Neozolid","Suprax","Tavanic 500 mg","Tavanic 750 mg","Tinifloxacin","Tavacin","Xiclav 1 gm","Zithrokan","Zathrotrue"]},
+ pain:{title:"مسكنات وخافض حرارة",subtitle:"أسماء ظاهرة على العبوات في الصورة، وتحتاج مطابقة العبوة والتركيز.",notice:"القائمة للتعريف والاستفسار فقط. اسأل الصيدلي عن ملاءمة المنتج وتفاصيله.",items:["Cetal","Dolphin","Voltaren"]},
+ cough:{title:"الكحة والبرد",subtitle:"منتجات ظاهرة في الرف الأوسط.",notice:"التصنيف حسب النص الظاهر على العبوة فقط، وتفاصيل المكونات تحتاج مراجعة العبوة الأصلية.",items:["Cough and Paracetamol"]},
+ digestive:{title:"الجهاز الهضمي ومنتجات أخرى",subtitle:"أسماء مقروءة جزئيًا أو منتجات من فئات مختلفة؛ راجع الصيدلي للتصنيف الدقيق.",notice:"بعض الأسماء التجارية أو دواعي الاستخدام غير مؤكدة من الصورة؛ لا تعتمد على هذه القائمة لاختيار دواء.",items:["Glycerin","Faktu","Valgestril","Femgesal","Lactevener","Triocept"]},
+ tests:{title:"اختبارات منزلية",subtitle:"منتجات الاختبار الظاهرة في الرف.",notice:"تحقق من نوع الاختبار وتاريخ الصلاحية وتعليمات العبوة مع الصيدلي.",items:["Baby Check","Preg Check"]},
+ unclear:{title:"عبوات تحتاج تأكيد الاسم",subtitle:"هذه عبوات ظاهرة في الصورة لكن لا يمكن قراءة الاسم التجاري عليها بدقة كافية.",notice:"لم نخمن أسماء هذه المنتجات. يلزم صورة أقرب للعبوة قبل إضافتها بالاسم الصحيح.",items:["عبوات بيضاء وخضراء أعلى الرف — الاسم غير واضح","عبوات بيضاء في الرف العلوي — الاسم غير واضح","عبوات رمادية بجانب Voltaren — الاسم غير واضح","عبوات بيضاء أسفل الرف — الاسم غير واضح"]}
+}
 let current="antibiotics",cart=0;
 function showHome(){document.getElementById("home").classList.remove("hidden");document.getElementById("categoryPage").classList.add("hidden");window.scrollTo({top:0,behavior:"smooth"})}
 function openCategory(key){current=key;const c=catalog[key];document.getElementById("home").classList.add("hidden");document.getElementById("categoryPage").classList.remove("hidden");document.getElementById("categoryTitle").textContent=c.title;document.getElementById("categorySubtitle").textContent=c.subtitle;document.getElementById("categoryNotice").textContent=c.notice;document.getElementById("search").value="";renderProducts();window.scrollTo({top:0,behavior:"smooth"})}
